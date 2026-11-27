@@ -13,6 +13,7 @@
 <img src="https://img.shields.io/badge/Age-20-00f5ff?style=for-the-badge&logo=cakephp&logoColor=white" alt="age"/>
 <img src="https://img.shields.io/badge/Karaj-Iran-ff0080?style=for-the-badge&logo=googlemaps&logoColor=white" alt="town"/>
 <img src="https://img.shields.io/badge/Cyber%E2%84%A2-Founder-7c3aed?style=for-the-badge&logo=hackthebox&logoColor=white" alt="cyber"/>
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-00ff41?style=for-the-badge&logo=handshake&logoColor=black" alt="collab"/>
 
 </div>
 
@@ -45,6 +46,13 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 
 <br/>
 
+<!-- ═══════════════ HACKER TERMINAL ═══════════════ -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+sudo+access+Cyber%E2%84%A2;%3E+Access+granted+%E2%9C%85;%3E+Welcome+back%2C+Lexington+%F0%9F%91%91" alt="terminal"/>
+</div>
+
+<br/>
+
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 <h2 align="center">🛠️ &nbsp;Tech Arsenal&nbsp; 🛠️</h2>
 
@@ -66,6 +74,40 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<h2 align="center">🚀 &nbsp;Projects&nbsp; 🚀</h2>
+
+<details open>
+<summary><b>⚡ Cyber™ — click to expand</b></summary>
+<br/>
+
+- 👑 **Cyber™** — the project I founded
+- 🌐 Website: coming soon
+- 🛠️ Built with JavaScript, PHP, HTML & CSS
+
+</details>
+
+<details>
+<summary><b>📦 More projects</b></summary>
+<br/>
+
+- 🔜 Coming soon...
+
+</details>
+
+<!--
+  برای نمایش کارت پروژه‌ی پین‌شده، این کد رو از کامنت دربیار
+  و REPO_NAME رو با اسم ریپوت عوض کن:
+
+<div align="center">
+  <a href="https://github.com/milibala613-afk/REPO_NAME">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=milibala613-afk&repo=REPO_NAME&theme=radical&hide_border=true&border_radius=15"/>
+  </a>
+</div>
+-->
+
+<br/>
 
 <!-- ═══════════════ STATS ═══════════════ -->
 <h2 align="center">📊 &nbsp;GitHub Stats&nbsp; 📊</h2>
@@ -109,8 +151,20 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 
 <br/>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
 <!-- ═══════════════ FUN ═══════════════ -->
+<h2 align="center">🎲 &nbsp;Random Dose&nbsp; 🎲</h2>
+
 <div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
+
+<br/>
+
+<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder" alt="joke"/>
+
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=FF0080&center=true&vCenter=true&width=700&lines=%22First+solve+the+problem.+Then%2C+write+the+code.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22Code+is+poetry.%22" alt="quotes"/>
 
@@ -128,6 +182,11 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-Message%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 <a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F%20%26%20Code-ff0080?style=flat-square"/>
+<img src="https://img.shields.io/badge/Powered%20by-Cyber%E2%84%A2-7c3aed?style=flat-square"/>
 
 </div>
 
