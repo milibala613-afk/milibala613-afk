@@ -3,13 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,20,24&height=260&section=header&text=MILAD%20LEXINGTON&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=%E2%9A%A1%20Founder%20of%20Cyber%E2%84%A2%20%E2%9A%A1&descAlignY=65&descSize=22" width="100%" alt="header"/>
 
-<a href="https://github.com/Milad-Lexington">
+<a href="https://github.com/milibala613-afk">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&duration=3200&pause=900&color=00F5FF&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=60&lines=Hi+There+%F0%9F%91%8B+I'm+Milad;Founder+of+Cyber%E2%84%A2+%F0%9F%91%91;Full-Stack+Web+Developer+%F0%9F%92%BB;JavaScript+%7C+PHP+%7C+HTML+%7C+CSS;Turning+coffee+into+code+%E2%98%95%E2%9A%A1;Let's+build+something+insane+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Milad-Lexington&label=PROFILE+VIEWS&color=ff0080&style=for-the-badge" alt="views"/>
+<img src="https://komarev.com/ghpvc/?username=milibala613-afk&label=PROFILE+VIEWS&color=ff0080&style=for-the-badge" alt="views"/>
 <img src="https://img.shields.io/badge/Age-20-00f5ff?style=for-the-badge&logo=cakephp&logoColor=white" alt="age"/>
 <img src="https://img.shields.io/badge/Karaj-Iran-ff0080?style=for-the-badge&logo=googlemaps&logoColor=white" alt="town"/>
 <img src="https://img.shields.io/badge/Cyber%E2%84%A2-Founder-7c3aed?style=for-the-badge&logo=hackthebox&logoColor=white" alt="cyber"/>
@@ -22,8 +22,6 @@
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
 <h2 align="center">👑 &nbsp;About Me&nbsp; 👑</h2>
-
-<div align="center">
 
 ```js
 const Milad = {
@@ -44,8 +42,6 @@ const Milad = {
 
 console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 ```
-
-</div>
 
 <br/>
 
@@ -76,16 +72,16 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=Milad-Lexington&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&border_radius=15" alt="stats"/>
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milad-Lexington&layout=compact&theme=radical&hide_border=true&border_radius=15&langs_count=8" alt="langs"/>
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=milibala613-afk&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&border_radius=15" alt="stats"/>
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milibala613-afk&layout=compact&theme=radical&hide_border=true&border_radius=15&langs_count=8" alt="langs"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Milad-Lexington&theme=radical&hide_border=true&border_radius=15&date_format=j%20M%5B%20Y%5D" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=milibala613-afk&theme=radical&hide_border=true&border_radius=15&date_format=j%20M%5B%20Y%5D" alt="streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Milad-Lexington&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=milibala613-afk&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
 
 </div>
 
@@ -95,7 +91,20 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 <h2 align="center">📈 &nbsp;Contribution Graph&nbsp; 📈</h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Milad-Lexington&theme=react-dark&bg_color=0d1117&color=00f5ff&line=ff0080&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Milad%20Lexington%20%E2%80%A2%20Activity" width="100%" alt="activity"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=milibala613-afk&theme=react-dark&bg_color=0d1117&color=00f5ff&line=ff0080&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Milad%20Lexington%20%E2%80%A2%20Activity" width="100%" alt="activity"/>
+</div>
+
+<br/>
+
+<!-- ═══════════════ SNAKE ═══════════════ -->
+<h2 align="center">🐍 &nbsp;Snake Eats My Commits&nbsp; 🐍</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/milibala613-afk/milibala613-afk/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/milibala613-afk/milibala613-afk/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/milibala613-afk/milibala613-afk/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <br/>
@@ -115,7 +124,7 @@ console.log(Milad.whoAmI()); // → "Lexington — Founder of Cyber™ 👑"
 <div align="center">
 
 <!-- 👇 لینک‌های خودت رو جایگزین کن -->
-<a href="https://github.com/Milad-Lexington"><img src="https://img.shields.io/badge/GitHub-Milad--Lexington-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/milibala613-afk"><img src="https://img.shields.io/badge/GitHub-milibala613--afk-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-Message%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 <a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
