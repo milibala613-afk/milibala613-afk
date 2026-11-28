@@ -1,10 +1,10 @@
 <!-- ☠️ ═══════════════ HEADER ═══════════════ ☠️ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8b0000,100:ff0000&height=280&section=header&text=LEXINGTON&fontSize=80&fontColor=ff0000&animation=fadeIn&fontAlignY=38&desc=%E2%98%A0%EF%B8%8F%20Founder%20of%20Cyber%E2%84%A2%20%E2%80%A2%20Full-Stack%20Dev%20%E2%80%A2%20Ethical%20Hacker%20%E2%98%A0%EF%B8%8F&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="./assets/header.svg" width="100%" alt="LEXINGTON"/>
 
 <a href="https://github.com/milibala613-afk">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=24&duration=2800&pause=700&color=FF0000&center=true&vCenter=true&width=760&height=60&lines=%3E+initializing+Lexington...;%3E+bypassing+firewall...+%5B+OK+%5D;%3E+root+access+granted+%E2%98%A0%EF%B8%8F;%3E+Founder+of+Cyber%E2%84%A2+%F0%9F%91%91;%3E+I+don't+break+limits.+I+write+them." alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=24&duration=2800&pause=700&color=FF0000&center=true&vCenter=true&width=780&height=60&lines=%3E+initializing+Lexington...;%3E+bypassing+firewall...+%5B+OK+%5D;%3E+root+access+granted+%E2%98%A0%EF%B8%8F;%3E+Founder+of+Cyber%E2%84%A2+%F0%9F%91%91;%3E+I+don't+break+limits.+I+write+them." alt="typing"/>
 </a>
 
 <br/>
@@ -19,31 +19,19 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:ff0000,100:000000&height=3" width="100%" alt="divider"/>
+<img src="./assets/heartbeat.svg" width="100%" alt="vital signs"/>
 
-<!-- ☠️ ═══════════════ SKULL ═══════════════ ☠️ -->
-<div align="center">
+<br/><br/>
 
-```
-        ______
-     .-"      "-.
-    /            \
-   |              |
-   |,  .-.  .-.  ,|
-   | )(__/  \__)( |
-   |/     /\     \|
-   (_     ^^     _)
-    \__|IIIIII|__/
-     | \IIIIII/ |
-     \          /
-      `--------`
-   [ L E X I N G T O N ]
-```
+<!-- ☠️ ═══════════════ LEGEND ═══════════════ ☠️ -->
+<h2 align="center">🩸 &nbsp;THE LEGEND OF LEXINGTON&nbsp; 🩸</h2>
 
-</div>
+<img src="./assets/bio.svg" width="100%" alt="bio"/>
 
-<!-- ☠️ ═══════════════ TERMINAL ═══════════════ ☠️ -->
-<h2 align="center">💀 &nbsp;SYSTEM BOOT&nbsp; 💀</h2>
+<br/>
+
+<!-- ☠️ ═══════════════ SYSTEM COMPROMISED ═══════════════ ☠️ -->
+<h2 align="center">💀 &nbsp;SYSTEM COMPROMISED&nbsp; 💀</h2>
 
 ```bash
 root@lexington:~# ./whoami.sh
@@ -55,8 +43,10 @@ root@lexington:~# ./whoami.sh
 [ OK ] Languages .................. JavaScript, PHP
 [ OK ] Also fluent in ............. HTML, CSS
 [ OK ] Website .................... null  # coming soon 👀
-[ OK ] Mindset .................... "Never stop building. Never stop learning."
-[ !! ] Warning .................... Caffeine level critical ☕
+[ !! ] INTRUSION DETECTED ......... source: Lexington
+[ !! ] FIREWALL ................... BYPASSED
+[ !! ] SANITY ..................... NOT FOUND
+[ !! ] Caffeine ................... CRITICAL ☕
 
 root@lexington:~# echo $STATUS
 🔥 Online. Shipping. Unstoppable.
@@ -65,7 +55,7 @@ root@lexington:~# _
 
 <br/>
 
-<!-- ☠️ ═══════════════ ABOUT (CODE) ═══════════════ ☠️ -->
+<!-- ☠️ ═══════════════ ARCHITECT ═══════════════ ☠️ -->
 <h2 align="center">👑 &nbsp;THE ARCHITECT&nbsp; 👑</h2>
 
 ```js
@@ -78,6 +68,7 @@ const Lexington = {
   otherLangs: ["HTML", "CSS"],
   focus:      ["Web Development", "Security", "Automation"],
   website:    null,                         // coming soon 👀
+  fears:      [],                           // nothing. he IS the fear.
   motto:      "Code is power. Use it wisely.",
 
   attack() {
@@ -88,6 +79,10 @@ const Lexington = {
 console.log(Lexington.attack());
 // → "Ship fast. Fix faster. Never stop."
 ```
+
+<br/>
+
+<img src="./assets/eyes.svg" width="100%" alt="they are watching"/>
 
 <br/>
 
@@ -155,6 +150,19 @@ console.log(Lexington.attack());
 
 </details>
 
+<details>
+<summary><b>☠️ DO NOT OPEN THIS</b></summary>
+<br/>
+
+```diff
+- I told you not to click.
+- Now you're in the logs.
++ Welcome to the dark side, stranger. 🩸
+! He is watching your cursor...
+```
+
+</details>
+
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:ff0000,100:000000&height=3" width="100%" alt="divider"/>
@@ -212,7 +220,7 @@ console.log(Lexington.attack());
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=4000&pause=1500&color=FF0000&center=true&vCenter=true&width=760&lines=%22The+quieter+you+become%2C+the+more+you+can+hear.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22There+is+no+patch+for+human+stupidity.%22;%22I+am+not+in+danger.+I+am+the+danger.%22" alt="quotes"/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=4000&pause=1500&color=FF0000&center=true&vCenter=true&width=780&lines=%22The+quieter+you+become%2C+the+more+you+can+hear.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22There+is+no+patch+for+human+stupidity.%22;%22I+am+not+in+danger.+I+am+the+danger.%22" alt="quotes"/>
 
 </div>
 
@@ -239,8 +247,4 @@ console.log(Lexington.attack());
 
 <br/>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2500&pause=500&color=FF0000&center=true&vCenter=true&width=500&lines=%3E+connection+terminated...;%3E+see+you+in+the+dark+%E2%98%A0%EF%B8%8F" alt="exit"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8b0000,100:ff0000&height=140&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="see you in your nightmares"/>
