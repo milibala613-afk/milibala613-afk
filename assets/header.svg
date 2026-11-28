@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="LEXINGTON - Founder of Cyber">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="60%" r="80%">
+      <stop offset="0" stop-color="#3a0000"/><stop offset=".55" stop-color="#0c0000"/><stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <linearGradient id="bl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c40000"/><stop offset="1" stop-color="#5a0000"/>
+    </linearGradient>
+    <radialGradient id="vg" cx="50%" cy="50%" r="72%">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".96"/>
+    </radialGradient>
+    <filter id="gl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" opacity=".4"/>
+    </pattern>
+    <g id="dr"><rect x="-3.5" y="-300" width="7" height="300"/><circle r="6.5" cy="2"/></g>
+    <g id="ey">
+      <ellipse rx="14" ry="7" fill="#ff1111" filter="url(#gl)"/>
+      <ellipse rx="2.4" ry="6" fill="#000"/>
+    </g>
+    <g id="pair">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .05;1 1;1 1" keyTimes="0;.85;.9;.95;1" dur="4.5s" repeatCount="indefinite"/>
+        <use xlink:href="#ey" x="-24"/><use xlink:href="#ey" x="24"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="1000" height="380" fill="url(#bg)"/>
+
+  <!-- dripping blood -->
+  <g fill="url(#bl)">
+    <g transform="translate(40 0)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 120;0 120" keyTimes="0;.7;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="7s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(130 0) scale(1.4 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 210;0 210" keyTimes="0;.7;1" dur="9s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="9s" begin="-3s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(250 0) scale(.9 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 90;0 90" keyTimes="0;.7;1" dur="6s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="6s" begin="-1s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(355 0) scale(1.3 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 170;0 170" keyTimes="0;.7;1" dur="8s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="8s" begin="-5s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(470 0)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 70;0 70" keyTimes="0;.7;1" dur="5s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="5s" begin="-2s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(585 0) scale(1.6 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 240;0 240" keyTimes="0;.7;1" dur="10s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="10s" begin="-6s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(690 0) scale(.9 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 140;0 140" keyTimes="0;.7;1" dur="7s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="7s" begin="-4s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(800 0) scale(1.3 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 190;0 190" keyTimes="0;.7;1" dur="8s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="8s" begin="-1s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(905 0)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 100;0 100" keyTimes="0;.7;1" dur="6s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="6s" begin="-3s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+    <g transform="translate(965 0) scale(1.2 1)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 160;0 160" keyTimes="0;.7;1" dur="9s" begin="-7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;.85;1" dur="9s" begin="-7s" repeatCount="indefinite"/><use xlink:href="#dr"/></g></g>
+
+    <rect width="1000" height="22"/>
+    <ellipse cx="60" cy="22" rx="30" ry="12"/><ellipse cx="170" cy="22" rx="40" ry="16"/>
+    <ellipse cx="290" cy="22" rx="26" ry="10"/><ellipse cx="400" cy="22" rx="38" ry="14"/>
+    <ellipse cx="520" cy="22" rx="30" ry="18"/><ellipse cx="640" cy="22" rx="42" ry="13"/>
+    <ellipse cx="750" cy="22" rx="28" ry="11"/><ellipse cx="860" cy="22" rx="36" ry="16"/>
+    <ellipse cx="960" cy="22" rx="34" ry="12"/>
+  </g>
+
+  <!-- lurking eyes -->
+  <use xlink:href="#pair" transform="translate(70 335) scale(.9)"/>
+  <use xlink:href="#pair" transform="translate(930 330) scale(.8)"/>
+
+  <!-- title -->
+  <g filter="url(#gl)" font-family="Impact,'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="118" text-anchor="middle" letter-spacing="8">
+    <text x="500" y="218" fill="#00e5ff" opacity=".55">LEXINGTON<animate attributeName="x" dur="4s" repeatCount="indefinite" calcMode="discrete" values="500;500;486;512;500;500;494;500" keyTimes="0;.5;.52;.54;.56;.8;.82;1"/></text>
+    <text x="500" y="218" fill="#ff0040" opacity=".6">LEXINGTON<animate attributeName="x" dur="4s" repeatCount="indefinite" calcMode="discrete" values="500;500;514;488;500;500;506;500" keyTimes="0;.5;.52;.54;.56;.8;.82;1"/></text>
+    <text x="500" y="218" fill="#e60000">LEXINGTON</text>
+    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="1;1;.15;1;.5;1;1" keyTimes="0;.3;.31;.33;.35;.37;1"/>
+  </g>
+
+  <text x="500" y="262" text-anchor="middle" font-family="'Courier New',monospace" font-size="22" letter-spacing="9" fill="#ff3b3b">FOUNDER OF CYBER™<animate attributeName="opacity" values="1;.55;1;.8;1" dur="2.4s" repeatCount="indefinite"/></text>
+  <text x="500" y="304" text-anchor="middle" font-family="'Courier New',monospace" font-size="14" letter-spacing="5" fill="#8a8a8a">THE ONE WHO WRITES YOUR NIGHTMARES<animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="1;1;0;1;.3;1;1" keyTimes="0;.5;.52;.54;.56;.58;1"/></text>
+
+  <!-- claw marks -->
+  <g fill="none" stroke="#ff1a1a" stroke-width="4" stroke-linecap="round">
+    <path d="M250 40 C290 140 330 240 370 340" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0" keyTimes="0;.4;.44;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.44;.8;.9;1" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M285 30 C325 130 365 230 405 330" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0" keyTimes="0;.42;.46;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.46;.8;.9;1" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M320 25 C360 125 400 225 440 325" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0" keyTimes="0;.44;.48;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.48;.8;.9;1" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- lightning flash -->
+  <rect width="1000" height="380" fill="#ff2a2a" opacity="0">
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;.28;0;.12;0;0" keyTimes="0;.6;.61;.63;.64;.66;1"/>
+  </rect>
+
+  <!-- scanlines + vignette -->
+  <rect width="1000" height="388" fill="url(#sc)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 4" dur=".25s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="1000" height="380" fill="url(#vg)"/>
+</svg>
