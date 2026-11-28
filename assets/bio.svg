@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-label="The legend of Lexington">
+  <defs>
+    <pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.3" fill="#000" opacity=".45"/></pattern>
+    <radialGradient id="vg" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <clipPath id="k0"><rect x="30" y="66" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.0385;.1;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k1"><rect x="30" y="102" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.1154;.1769;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k2"><rect x="30" y="138" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.1923;.2538;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k3"><rect x="30" y="174" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.2692;.3308;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k4"><rect x="30" y="210" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.3462;.4077;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k5"><rect x="30" y="246" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.4231;.4846;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k6"><rect x="30" y="282" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.5;.5615;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k7"><rect x="30" y="318" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.5769;.6385;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k8"><rect x="30" y="354" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.6538;.7154;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k9"><rect x="30" y="384" width="0" height="40"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.7308;.7923;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="k10"><rect x="30" y="426" width="0" height="30"><animate attributeName="width" values="0;0;940;940" keyTimes="0;.8077;.8692;1" dur="26s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="478" rx="14" fill="#060000" stroke="#5a0000" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="40" rx="14" fill="#1a0000"/>
+  <circle cx="28" cy="21" r="6" fill="#ff3b3b"/><circle cx="50" cy="21" r="6" fill="#a00000"/><circle cx="72" cy="21" r="6" fill="#500000"/>
+  <text x="100" y="26" font-family="'Courier New',monospace" font-size="14" fill="#aa5555">lexington@cyber: ~ — /var/log/lexington.bio</text>
+
+  <g font-family="'Courier New',Courier,monospace" font-size="19" fill="#d8d8d8">
+    <g clip-path="url(#k0)"><text x="34" y="88"><tspan fill="#ff4d4d">root@cyber:~#</tspan> cat /var/log/lexington.bio</text></g>
+    <g clip-path="url(#k1)"><text x="34" y="124">&gt; Born in Karaj. Raised by the glow of a screen at 3 AM.</text></g>
+    <g clip-path="url(#k2)"><text x="34" y="160">&gt; At 20 he speaks to machines. They answer. They obey.</text></g>
+    <g clip-path="url(#k3)"><text x="34" y="196">&gt; He founded <tspan fill="#ff4d4d">Cyber™</tspan> the night the servers began to whisper.</text></g>
+    <g clip-path="url(#k4)"><text x="34" y="232">&gt; JavaScript is his blade. PHP is his poison.</text></g>
+    <g clip-path="url(#k5)"><text x="34" y="268">&gt; He does not sleep. He compiles.</text></g>
+    <g clip-path="url(#k6)"><text x="34" y="304">&gt; Every bug you buried... he has already found.</text></g>
+    <g clip-path="url(#k7)"><text x="34" y="340">&gt; Firewalls fear him. Logs forget him.</text></g>
+    <g clip-path="url(#k8)"><text x="34" y="376">&gt; You are not reading this README.</text></g>
+    <g clip-path="url(#k9)" font-size="26" font-weight="bold">
+      <text x="34" y="414" fill="#00e5ff" opacity=".5">&gt; This README is reading YOU.<animate attributeName="x" dur="3s" repeatCount="indefinite" calcMode="discrete" values="34;34;28;40;34;34" keyTimes="0;.5;.52;.54;.56;1"/></text>
+      <text x="34" y="414" fill="#ff0040" opacity=".6">&gt; This README is reading YOU.<animate attributeName="x" dur="3s" repeatCount="indefinite" calcMode="discrete" values="34;34;40;28;34;34" keyTimes="0;.5;.52;.54;.56;1"/></text>
+      <text x="34" y="414" fill="#ff1a1a">&gt; This README is reading YOU.</text>
+    </g>
+    <g clip-path="url(#k10)"><text x="34" y="448"><tspan fill="#ff4d4d">root@cyber:~#</tspan> </text></g>
+  </g>
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.8692;.87;1" dur="26s" repeatCount="indefinite"/>
+    <rect x="194" y="431" width="11" height="22" fill="#ff4d4d"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite" calcMode="discrete"/></rect>
+  </g>
+
+  <rect x="1" y="1" width="998" height="478" rx="14" fill="url(#sc)"><animate attributeName="opacity" values="1;.6;1;.8;1" dur="3s" repeatCount="indefinite"/></rect>
+  <rect x="1" y="1" width="998" height="478" rx="14" fill="url(#vg)"/>
+</svg>
